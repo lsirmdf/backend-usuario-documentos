@@ -29,14 +29,9 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
-# Archivos de subida (uploads)
-uploads/
-*.pdf
-*.jpg
-*.png
-*.jpeg
-*.gif
-test_*.pdf
+# Uploads (ignorar contenido pero mantener carpeta)
+uploads/*
+!uploads/.gitkeep
 
 # Archivos de log
 *.log
