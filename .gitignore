@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE - PyCharm / IntelliJ
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Base de datos
+*.sqlite3
+*.db
+*.sqlite
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de subida (uploads)
+uploads/
+*.pdf
+*.jpg
+*.png
+*.jpeg
+*.gif
+test_*.pdf
+
+# Archivos de log
+*.log
+logs/
+
+# Archivos de entorno
+.env.local
+.env.development
+.env.production
+
+
